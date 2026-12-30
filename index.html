@@ -1,1 +1,23 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Genealogy of the Islamic Textual Tradition</title></head><body><script>fetch('./genealogy_of_the_islamic_textual_tradition_1_1450_ah_3d_illuminated_observatory.html').then(r => r.text()).then(html => { document.open(); document.write(html); document.close(); });</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Genealogy of the Islamic Textual Tradition</title>
+</head>
+<body>
+  <script>
+    fetch('./genealogy_of_the_islamic_textual_tradition_1_1450_ah_3d_illuminated_observatory.html')
+      .then(r => r.text())
+      .then(html => {
+        const target = '<main class="max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 flex-1 space-y-6">';
+        const intro = `<section aria-label="About this observatory" class="bg-[#FFFDF8] border border-[#D4AF37]/30 rounded-xl px-4 py-3 text-sm text-slate-700 leading-relaxed shadow-sm">
+  <p><strong class="text-slate-900 font-semibold">About this observatory:</strong> This interactive site maps 1,450 years of Islamic scholarship (1–1450 AH) across 8,462 historical texts and 1.14 billion words from the OpenITI corpus. Use the tabs above to explore texts in 3D, trace key concepts and citation networks across centuries and regions, or search the full catalog of works.</p>
+</section>`;
+        html = html.replace(target, target + '\n' + intro);
+        document.open();
+        document.write(html);
+        document.close();
+      });
+  </script>
+</body>
+</html>
